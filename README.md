@@ -1,0 +1,1 @@
+# Como-calcular-Giro-de-Estoque-no-Power-BI
